@@ -1,0 +1,1 @@
+shell=/bin/bash pid=1137981 note=cd는 builtin, ls는 외부 바이너리
