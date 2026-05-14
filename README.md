@@ -1,6 +1,13 @@
-# learning-journal 📓
+# learning-journal
 
-CLI · 개발 · ROS · AI 관련 학습 결과물을 **시즌·주제별로 누적 보관**하는 개인 학습 저장소.
+Learn. Build. Reflect.
+
+A living journal for AI workflows, robotics experiments,
+adaptive systems, and continuous learning.
+
+보통 사람들을 위한 실험과 학습의 공간
+
+
 
 ## 구조
 
