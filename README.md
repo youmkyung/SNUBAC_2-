@@ -38,6 +38,8 @@ journal/
 
 `newsletter.sh` 가 매주 뉴스레터 생성 시 빈 템플릿을 자동 생성한다(이미 존재하면 덮어쓰지 않음).
 
+> 💡 **생성(8섹션) ↔ 소비(6섹션) 매핑**: 뉴스레터 prompt는 *전달용 8섹션*(개념·미션·CLI·프롬프트·Codex 팁·git·Confluence·체크리스트)으로 설계되었고, 학습 노트는 *내재화용 6섹션*으로 압축됩니다. 학습 노트는 뉴스레터 1·2번 섹션을 본인 언어로 재구성하는 것이 핵심입니다.
+
 ## 관련 저장소
 
 - 뉴스레터 생성 시스템: [`youmkyung/ros-espresso`](https://github.com/youmkyung/ros-espresso) (private)
