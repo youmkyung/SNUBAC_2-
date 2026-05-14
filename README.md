@@ -41,7 +41,6 @@ journal/
 ## 관련 저장소
 
 - 뉴스레터 생성 시스템: [`youmkyung/ros-espresso`](https://github.com/youmkyung/ros-espresso) (private)
-- 셋업 스냅샷: [`chquandogong/dogux-toolbox`](https://github.com/chquandogong/dogux-toolbox) `docs/ros-espresso/`
 
 ## 의사결정 기록
 
